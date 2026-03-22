@@ -1,0 +1,1 @@
+TOKEN = "vk1.a.pOLjwIuHba-fD-Extshq6el1J0Dn85IBGN6K-xf-qLVl6vjGQZubMr--DsM7gJpdZSMurcw3pGeYkRcWa8si5uRBrcOajN4y-1IWD7ymqZnpgf0OBaRCbrC9N9FmRpJrsCOaakedgn3apHid3sZGKWUTQL9UOexF3ZM1sGjBTlr0yNf8mg-eEzcZQWQ4Ecu5DupEwxEkEKrMwIOIwWD5Mw"
